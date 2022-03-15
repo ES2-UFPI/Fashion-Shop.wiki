@@ -1,1 +1,1 @@
-Welcome to the Fashion-Shop wiki!
+# Welcome to the Fashion-Shop wiki!
