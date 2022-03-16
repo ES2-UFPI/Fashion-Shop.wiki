@@ -25,7 +25,8 @@ Na camada de visualização, será utilizado o padrão comportamental **State**,
 Na camada de lógica, o padrão utilizado será o **Facade**, com o framework Express, que fornece uma interface mais simples para lidar com funcionalidades mais complexas da tecnologia NodeJS.
 
 ## Diagrama de implantação
-![arq](https://user-images.githubusercontent.com/35118969/158701632-6b29fe81-ed1f-4695-bef5-d4a95a4eb489.PNG)
+![Diagrama drawio](https://user-images.githubusercontent.com/35118969/158704403-c0c1456c-7c3d-4d32-8be4-dc976d6d205a.png)
+
 1. O usuário informa a url do site que inicia uma conexão com o servidor em que o Front-End está.
 2. Recebendo essa requisição, o servidor então inicia uma conexão API REST com o servidor Back-End.
 3. O servidor Back-End recebe a requisição do Front e inicia contato com o Banco de Dados (MongoDB/ATLAS) na nuvem.
