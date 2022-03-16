@@ -25,5 +25,6 @@ Na camada de visualização, será utilizado o padrão comportamental **State**,
 Na camada de lógica, o padrão utilizado será o **Facade**, com o framework Express, que fornece uma interface mais simples para lidar com funcionalidades mais complexas da tecnologia NodeJS.
 
 ## Diagrama de implantação
+![arq](https://user-images.githubusercontent.com/35118969/158701632-6b29fe81-ed1f-4695-bef5-d4a95a4eb489.PNG)
 
 ## Definição Tecnológica
