@@ -21,6 +21,8 @@ Os módulos dessa camada representam as classes da aplicação. Cada um deles é
 Esta camada consiste na persistência e no gerenciamento dos dados em um banco de dados, composto por tabelas e relacionamentos. 
 
 ### Padrões de Projeto
+Na camada de visualização, será utilizado o padrão comportamental **State**, nativo da biblioteca React, que pode alterar elementos da interface conforme determinados estados internos são alterados.
+Na camada de lógica, o padrão utilizado será o **Facade**, com o framework Express, que fornece uma interface mais simples para lidar com funcionalidades mais complexas da tecnologia NodeJS.
 
 ## Diagrama de implantação
 
