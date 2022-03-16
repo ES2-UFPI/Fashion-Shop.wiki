@@ -30,5 +30,5 @@ Na camada de lógica, o padrão utilizado será o **Facade**, com o framework Ex
 1. O usuário informa a url do site que inicia uma conexão com o servidor em que o Front-End está.
 2. Recebendo essa requisição, o servidor então inicia uma conexão API REST com o servidor Back-End.
 3. O servidor Back-End recebe a requisição do Front e inicia contato com o Banco de Dados (MongoDB/ATLAS) na nuvem.
-5.
+5. Os dados são retornados para o cliente através de 3,2 e 1.
 ## Definição Tecnológica
