@@ -28,3 +28,4 @@ Na camada de lógica, o padrão utilizado será o **Facade**, com o framework Ex
 ![arq](https://user-images.githubusercontent.com/35118969/158701632-6b29fe81-ed1f-4695-bef5-d4a95a4eb489.PNG)
 
 ## Definição Tecnológica
+* mais ou menos
