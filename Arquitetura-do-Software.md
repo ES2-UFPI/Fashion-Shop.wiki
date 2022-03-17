@@ -32,3 +32,20 @@ Na camada de lógica, o padrão utilizado será o **Facade**, com o framework Ex
 3. O servidor Back-End recebe a requisição do Front e inicia contato com o Banco de Dados (MongoDB/ATLAS) na nuvem.
 5. Os dados são retornados para o cliente através de 3,2 e 1.
 ## Definição Tecnológica
+
+O projeto irá utilizar as seguintes tecnologias para implementação:
+
+
+|             |      tecnologia  |  linguagem/meio |
+|----------   |:-------------:   |------:          |
+| Frontend    |     react        |   javascript    |
+| Backend     |    nodejs        |   javascrit     |
+| Database    | mongoDb/RealTime |   NoSql/ORM     |
+
+Podemos definir também outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
+
+- Visual Studio Code: editor de código-fonte;
+- Stripe: API para integrar pagamentos a plataforma
+- Heroku: servidor para implantação da API;
+- firebase: utilizar serviço de database em realtime para criação de sockets para criar serviço de troca de mensagens.
+- Github Pages: servidor para implantação da versão Web.
