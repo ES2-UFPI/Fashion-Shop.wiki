@@ -39,7 +39,7 @@ O projeto irá utilizar as seguintes tecnologias para implementação:
 |             |      tecnologia  |  linguagem/meio |
 |----------   |:-------------:   |------:          |
 | Frontend    |     react        |   javascript    |
-| Backend     |    nodejs        |   javascrit     |
+| Backend     |     nodejs       |   javascript     |
 | Database    | mongoDb/RealTime |   NoSql/ORM     |
 
 Podemos definir também outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
