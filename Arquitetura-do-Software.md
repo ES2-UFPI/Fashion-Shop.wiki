@@ -2,6 +2,7 @@ Esta página contempla as informações pertinentes à arquitetura do software.
 
 ## Visão Geral
 ![arq1](https://user-images.githubusercontent.com/56311925/158916482-7479f26b-e489-4e25-a7b8-4ec8603e5330.png)
+
 O Fashion Shop utiliza o padrão de arquitetura em Camadas, onde cada camada fornece um conjunto de serviços. Cada camada apenas solicita serviços da camada inferior e fornece serviços para a camada superior, possibilitando assim um desenvolvimento incremental. As camadas são a de Visualização ou Apresentação, a camada Lógica ou de Negócio e a camada de Dados. As três camadas se organizam como mostrado na figura acima e serão descritas de forma mais detalhada a seguir.
 
 O sistema também se comunicará com uma API de pagamentos chama Stripe, para receber pagamentos e gerenciar essa operação.
