@@ -38,8 +38,8 @@ O projeto irá utilizar as seguintes tecnologias para implementação:
 
 |             |      tecnologia  |  linguagem/meio |
 |----------   |:-------------:   |------:          |
-| Frontend    |     react        |   javascript    |
-| Backend     |     nodejs       |   javascript     |
+| Frontend    |     React        |   javascript    |
+| Backend     |     NodeJS       |   javascript     |
 | Database    | mongoDb/RealTime |   NoSql/ORM     |
 
 Podemos definir também outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
@@ -51,7 +51,7 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 - Github Pages: Servidor para implantação da versão Web
 
 Motivações para escolha tecnológica: 
-- React: Ferramente amplamente utilizada e com diversos componentes prontos que auxiliarão no desenvolvimento do projeto.
+- React: Ferramenta amplamente utilizada e com diversos componentes de e-commerce prontos que auxiliarão no desenvolvimento do projeto.
 - NodeJs: Ampla comunidade e integração rápida com ferramentas como o express que resolverão a parte de criação da API e que ao mesmo tempo proporciona outras ferramentas como o axios que auxiliam para o consumo de outras API's, ademais, possui uma biblioteca criada pela google para integrar com o firebase. 
 - MongoDb: Banco não relacional rápido, com fácil implementação utilizando ORM.
 - RealTime: Serviço de banco de dados rápido e com conexão por socket provido pela biblioteca disponibilizada pela google do firebase para o nodejs
