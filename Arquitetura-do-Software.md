@@ -47,7 +47,7 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 - Visual Studio Code: editor de código-fonte;
 - Stripe: API para integrar pagamentos a plataforma
 - Heroku: Servidor para implantação da API;
-- Firebase: Fornece um serviço de database chamado realtime para criação de sockets para criar serviço de troca de mensagens.
+- Firebase: Fornece um serviço de database chamado realtime para criação de sockets para desenvolver um serviço de troca de mensagens.
 - Github Pages: Servidor para implantação da versão Web
 
 Motivações para escolha tecnológica: 
