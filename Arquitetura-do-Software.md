@@ -52,6 +52,6 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 
 Motivações para escolha tecnológica: 
 - React: Ferramenta amplamente utilizada e com diversos componentes de e-commerce prontos que auxiliarão no desenvolvimento do projeto.
-- NodeJs: Ampla comunidade e integração rápida com ferramentas como o express que resolverão a parte de criação da API e que ao mesmo tempo proporciona outras ferramentas como o axios que auxiliam para o consumo de outras API's, ademais, possui uma biblioteca criada pela google para integrar com o firebase. 
-- MongoDb: Banco não relacional rápido, com fácil implementação utilizando ORM.
+- NodeJs: Ampla comunidade e integração rápida com ferramentas como o express que resolverão a parte de criação da API e que ao mesmo tempo proporciona outras ferramentas como o axios que auxiliam para o consumo de outras API's como a do stripe, ademais, possui uma biblioteca criada pela google para integrar com o firebase. 
+- MongoDb: Banco não relacional rápido, com fácil implementação utilizando ORM que, por sua vez, pode armazenar dados e escalar rapidamente, permitindo a inserção de objetos com agilidade.
 - RealTime: Serviço de banco de dados rápido e com conexão por socket provido pela biblioteca disponibilizada pela google do firebase para o nodejs
