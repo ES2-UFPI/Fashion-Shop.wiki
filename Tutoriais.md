@@ -26,3 +26,13 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 ## Stripe
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/2560px-Stripe_Logo%2C_revised_2016.svg.png" width=300><br>
 Para o processamento das transações financeiras realizadas na aplicação, utilizaremos a API do Stripe, cujos serviços são bastante utilizados por diversas startups e grandes corporações em todo o mundo.
+
+### Utilizando o Stripe
+- Antes de tudo, é necessário o cadastro no site, que pode ser feito [aqui](https://dashboard.stripe.com/register), além da confirmação do cadastro pelo endereço de email informado.  
+- Após criada a conta, clique na opção **ignorar por enquanto**, como destacado na imagem a seguir.  
+
+![ignorar por enquanto](https://user-images.githubusercontent.com/32960040/159139937-3f40cf3b-226b-49dd-a969-d8bb61ef2094.JPG)  
+- A seguir, clique na opção **desenvolvedores**, e em seguida, na opção **chaves da API**, na barra lateral.  
+
+![clicar](https://user-images.githubusercontent.com/32960040/159140016-8b76679e-5ade-4635-a843-220ee24c085b.JPG)
+- As duas chaves (publicável e secreta) serão as utilizadas na aplicação, no front-end e back-end, respectivamente.
