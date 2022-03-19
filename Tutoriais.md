@@ -24,3 +24,5 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 ## Firebase
 
 ## Stripe
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/2560px-Stripe_Logo%2C_revised_2016.svg.png" width=300><br>
+Para o processamento das transações financeiras realizadas na aplicação, utilizaremos a API do Stripe, cujos serviços são bastante utilizados por diversas startups e grandes corporações em todo o mundo.
