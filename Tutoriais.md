@@ -16,13 +16,17 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 
 ## React
 
-## Node.js
-### Express
 
+### Express
+![image](https://miro.medium.com/max/766/1*uPL1uCtLBRSk6akPL2hNzg.jpeg)
+- O express é uma biblioteca node que facilita a criação de API, criamos um tutorial explicando seu uso junto a outras ferramentas: (Criando um middleware para explicar sobre express, axios e json-server)[https://youtu.be/nidAKmBTiwc]
 ## MongoDB
 
 ## Firebase
+![image](https://miro.medium.com/max/1024/1*HFlYgB6gVLc4Su9HsB9MZg.png)
 
+- O Firebase é um serviço de backend as a service (BaaS) e fornece desde banco de dados a host de páginas. 
+Para instalar e consumir seus serviços, seguir o tutorial a seguir: [Como usar o Firebase com nodejs](https://youtu.be/YbuzLCOZrDg)
 ## Stripe
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/2560px-Stripe_Logo%2C_revised_2016.svg.png" width=300><br>
 Para o processamento das transações financeiras realizadas na aplicação, utilizaremos a API do Stripe, cujos serviços são bastante utilizados por diversas startups e grandes corporações em todo o mundo.
