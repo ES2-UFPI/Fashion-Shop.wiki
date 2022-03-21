@@ -30,24 +30,26 @@ Exemplo de componente utilizando JSX.
 ![image](https://user-images.githubusercontent.com/35118969/159290741-afeba009-bf56-478a-9950-43476308b679.png)
 
 ### Estados
-Cada componente React pode ter um estado. Isso signifoca que 
+Cada componente React pode ter um estado. Isso significa que ...
+
 #### Exemplo de estados no React
-Um dos hooks mais utilizados no React chama-se useState, que é destinado a manipular estados na nossa aplicação dinamicamente. Exemplificaremos a utilização do useState no exemplo a seguir.
+Hooks são uma adição relativamente recente ao React, que nos permite ter acesso a vários recursos da biblioteca sem necessidade de escrevermos classes.
+Um dos hooks mais utilizados no React chama-se useState, que é destinado a manipular estados na nossa aplicação dinamicamente. Ilustraremos a utilização do useState no exemplo a seguir.
 
-![exemplo inicial](https://user-images.githubusercontent.com/32960040/159264358-3b78c2a4-66ab-433e-8896-d6b32480ffc7.JPG)
+![exemplo inicial](https://user-images.githubusercontent.com/32960040/159264358-3b78c2a4-66ab-433e-8896-d6b32480ffc7.JPG)  
 
-A função useState retorna um array de dois valores, sendo o primeiro a variável, e o segundo a função responsável pela alteração da mesma. Também configuramos o valor inicial de counter como 0 (zero).
-Além disso, temos dois botões que, ao serem clicados, aumentam ou diminuem o valor de counter em 1 (um), através das funções handlePlus e handleMinus, respectivamente.
-Porém, essa ainda não é a melhor abordagem. Demonstraremos através da função setTimeout, que executa o trecho de código definido após um tempo determinado.
+A função **useState** retorna um array de dois valores, sendo o primeiro a variável, e o segundo a função responsável pela alteração da mesma. Também configuramos o valor inicial de counter como 0 (zero).
+Além disso, temos dois botões que, ao serem clicados, aumentam ou diminuem o valor de counter em 1 (um), através das funções **handlePlus** e **handleMinus**, respectivamente.
+Porém, essa ainda não é a melhor abordagem. Demonstraremos através da função **setTimeout**, que executa o trecho de código definido após um tempo determinado.
 
 ![setTimeout](https://user-images.githubusercontent.com/32960040/159265173-b4b45a54-84c6-4538-a74f-8574cc587c3f.JPG)
 
-Nesse exemplo, o valor de counter é acrescido de um dois segundos após o clique. Se clicarmos mais de uma vez no botão antes dos dois segundos decorridos, a variável counter será acrescida apenas de um, e não da quantidade de cliques que fizemos.
+Nesse exemplo, o valor de **counter** é acrescido de um dois segundos após o clique. Se clicarmos mais de uma vez no botão antes dos dois segundos decorridos, a variável **counter** será acrescida apenas de um, e não da quantidade de cliques que fizemos.
 Isso acontece porque nesse exemplo, o novo estado sempre depende do estado anterior. Logo, precisamos fazer uma correção para que execute perfeitamente. A alteração está exibida a seguir.
  
 ![Abordagem correta](https://user-images.githubusercontent.com/32960040/159265643-8193cbf0-9a6a-4bcf-8caa-d720a17ad1cc.JPG)
 
-Nessa abordagem, enviamos uma função dentro de setCounter, que recebe o estado prévio, e assim pode modificá-lo sem problemas. Executando o código, agora podemos ver que o problema anterior foi resolvido.
+Nessa abordagem, enviamos uma função como parâmetro de **setCounter**, que recebe o estado prévio, e assim pode modificá-lo sem problemas. Executando o código, agora podemos ver que o problema anterior foi resolvido.
 
 Este tutorial também pode ser visto em vídeo: [Exemplo de useState em ReactJS](https://youtu.be/XzjjSK7Ycwo)
 
