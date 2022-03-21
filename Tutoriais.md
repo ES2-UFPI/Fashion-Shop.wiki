@@ -15,6 +15,8 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 
 
 ## React
+### Visão Geral
+React é uma biblioteca javascript para a construção de interface de usuário.
 ### Exemplo de estados no React
 Um dos hooks mais utilizados no React chama-se useState, que é destinado a manipular estados na nossa aplicação dinamicamente. Exemplificaremos a utilização do useState no exemplo a seguir.
 
