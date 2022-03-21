@@ -19,7 +19,7 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 * React é uma biblioteca javascript para a construção de interface de usuário.
 * É baseada em componentes. 
 ### Componentes
-Componentes em React são classes ou funções javascript. Componentes permitem você dividir a UI em partes independentes, reutilizáveis e pensar em cada parte isoladamente. Por exemplo, um botão, um header, um footer, uma lista, o item da lista, todos esses podem ser componente.
+Componentes em React são classes ou funções javascript. Eles aceitam entradas arbitrárias (chamadas “props”) e retornam elementos React que descrevem o que deve aparecer na tela. Componentes permitem você dividir a UI em partes independentes, reutilizáveis e pensar em cada parte isoladamente. Por exemplo, um botão, um header, um footer, uma lista, o item da lista, todos esses podem ser componentes.
 ### Estados
 #### Exemplo de estados no React
 Um dos hooks mais utilizados no React chama-se useState, que é destinado a manipular estados na nossa aplicação dinamicamente. Exemplificaremos a utilização do useState no exemplo a seguir.
