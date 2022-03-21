@@ -1,11 +1,11 @@
 ## Ferramentas Necessárias
 ### Visual Studio Code (IDE)
-<img src="https://code.visualstudio.com/assets/docs/getstarted/tips-and-tricks/getstarted_page.png" width=700><br>
+<img src="https://code.visualstudio.com/assets/docs/getstarted/tips-and-tricks/getstarted_page.png" width="700"><br>
 - O Visual Studio Code é um editor de código-fonte criado pela Microsoft, incluindo vários recursos que facilitam o processo de desenvolvimento.  
 O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 
 ### Node.js
-<img src="https://nodejs.org/static/images/logo.svg" width=300><br>
+<img src="https://nodejs.org/static/images/logo.svg" width="300"><br>
 - O Node.js é um ambiente de execução Javascript _server-side_. Com ele é possível criar e executar aplicações Javascript sem dependendência de um _browser_.
 - O Node.js pode ser instalado em Windows, Linux ou Mac através [desse tutorial](https://www.treinaweb.com.br/blog/instalacao-do-node-js-windows-mac-e-linux/#:~:text=js%20em%20Windows%2C%20Mac%20e,baixar%20(LTS%20e%20Current).)  
 
@@ -15,6 +15,8 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 
 
 ## React
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" width="300"><br>
+
 ### Visão Geral
 * React é uma biblioteca javascript para a construção de interface de usuário.
 * É baseada em componentes. 
@@ -47,22 +49,26 @@ Isso acontece porque nesse exemplo, o novo estado sempre depende do estado anter
 
 Nessa abordagem, enviamos uma função dentro de setCounter, que recebe o estado prévio, e assim pode modificá-lo sem problemas. Executando o código, agora podemos ver que o problema anterior foi resolvido.
 
-(VIDEO)
+Este tutorial também pode ser visto em vídeo: [Exemplo de useState em ReactJS](https://youtu.be/XzjjSK7Ycwo)
 
 ## Express
-![image](https://miro.medium.com/max/766/1*uPL1uCtLBRSk6akPL2hNzg.jpeg)
-- O express é uma biblioteca node que facilita a criação de API, criamos um tutorial explicando seu uso junto a outras ferramentas: 
-[Criando um middleware para explicar sobre express, axios e json-server](https://youtu.be/nidAKmBTiwc)
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" width="500"><br>
+- O express é um framerork para Node.js que facilita a criação de APIs.
+- Criamos um tutorial explicando seu uso junto a outras ferramentas: [Criando um middleware para explicar sobre express, axios e json-server](https://youtu.be/nidAKmBTiwc)
+
 ## MongoDB
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/1024px-MongoDB_Logo.svg.png" width="500"><br>
 
 ## Firebase
-![image](https://miro.medium.com/max/1024/1*HFlYgB6gVLc4Su9HsB9MZg.png)
+<img src="https://seeklogo.com/images/F/firebase-logo-402F407EE0-seeklogo.com.png" width="150"><br>
 
 - O Firebase é um serviço de backend as a service (BaaS) e fornece desde banco de dados a host de páginas. 
-Para instalar e consumir seus serviços, seguir o tutorial a seguir: [Como usar o Firebase com nodejs](https://youtu.be/YbuzLCOZrDg)
+- Para instalar e consumir seus serviços, seguir o tutorial a seguir: [Como usar o Firebase com nodejs](https://youtu.be/YbuzLCOZrDg)
+
 ## Stripe
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/2560px-Stripe_Logo%2C_revised_2016.svg.png" width=300><br>
-Para o processamento das transações financeiras realizadas na aplicação, utilizaremos a API do Stripe, cujos serviços são bastante utilizados por diversas startups e grandes corporações em todo o mundo.
+
+- Para o processamento das transações financeiras realizadas na aplicação, utilizaremos a API do Stripe, cujos serviços são bastante utilizados por diversas startups e grandes corporações em todo o mundo.
 
 ### Utilizando o Stripe
 - Antes de tudo, é necessário o cadastro no site, que pode ser feito [aqui](https://dashboard.stripe.com/register), além da confirmação do cadastro pelo endereço de email informado.  
