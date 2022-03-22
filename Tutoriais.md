@@ -20,20 +20,18 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 ### Visão Geral
 * React é uma biblioteca javascript para a construção de interface de usuário.
 * É baseada em componentes. 
+
 ### Componentes
-Componentes em React são classes ou funções javascript. Eles aceitam entradas arbitrárias (chamadas “props”) e retornam elementos React que descrevem o que deve aparecer na tela. Componentes permitem você dividir a UI em partes independentes, reutilizáveis e pensar em cada parte isoladamente. Por exemplo, um botão, um header, um footer, uma lista, o item da lista, todos esses podem ser componentes a atuarem de forma isolada um do outro.
-https://drive.google.com/file/d/1NMdsoSWQsxbm40ApWuIrZxTYvKOunIMh/view
-#### JSX
+Componentes em React são classes ou funções javascript. Eles aceitam entradas arbitrárias (chamadas “props”) e retornam elementos React que descrevem o que deve aparecer na tela. Componentes permitem você dividir a UI em partes independentes, reutilizáveis e pensar em cada parte isoladamente. Por exemplo, um botão, um header, um footer, uma lista, o item da lista, todos esses podem ser componentes a atuarem de forma isolada um do outro.  
+[Tutorial em vídeo com os principais conceitos do React](https://drive.google.com/file/d/1NMdsoSWQsxbm40ApWuIrZxTYvKOunIMh/view)
+
+### JSX
 JSX é uma extensão de sintaxe para JavaScript. Possui grande parte da sintaxe do HTML, como div, h1, spam, no entanto difere em muitos fatores.Por exemplo, para nomear um elemento como sendo uma classe, no HTML apenas acrescenta-se o atributo _class_, já no JSX a sistaxe é _className_. Os criadores do React recomendam usar JSX com o React para descrever como a UI deve parecer.
 
+![image](https://user-images.githubusercontent.com/35118969/159290741-afeba009-bf56-478a-9950-43476308b679.png)  
 Exemplo de componente utilizando JSX.
 
-![image](https://user-images.githubusercontent.com/35118969/159290741-afeba009-bf56-478a-9950-43476308b679.png)
-
-### Estados
-Cada componente React pode ter um estado. Isso significa que ...
-
-#### Exemplo de estados no React
+### Exemplo de estados no React
 Hooks são uma adição relativamente recente ao React, que nos permite ter acesso a vários recursos da biblioteca sem necessidade de escrevermos classes.
 Um dos hooks mais utilizados no React chama-se useState, que é destinado a manipular estados na nossa aplicação dinamicamente. Ilustraremos a utilização do useState no exemplo a seguir.
 
