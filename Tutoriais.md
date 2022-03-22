@@ -59,6 +59,34 @@ Este tutorial também pode ser visto em vídeo: [Exemplo de useState em ReactJS]
 
 ## MongoDB
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/1024px-MongoDB_Logo.svg.png" width="500"><br>
+- O MongoDB é um banco de dados orientado a documentos, multiplataforma, com uma grande escalabilidade e flexibilidade. O modelo documental do MongoDB é simples, ao mesmo tempo em que oferece todas as capacidades necessárias para atender aos requisitos mais complexos em qualquer escala. 
+- Os dados podem ser aninhados em hierarquias complexas e continuar a ser indexáveis e fáceis de buscar. Utiliza uma interface de query unificada para qualquer caso de uso. 
+- No MongoDB, Javascript pode ser usado em consultas, funções de agregação e enviado direto ao banco de dados para ser executado.
+- Possui suporte para transações ACID multi-documento.
+- A edição MongoDB Community Server é a versão local do banco de dados distribuído. O MongoDB também é oferecido como um serviço gerenciável na nuvem com o MongoDB Atlas. Para fazer o download, basta acessar [este link](https://www.mongodb.com/try/download).
+
+### Estabelecendo uma conexão
+Exemplo de conexão a um banco de dados MongoDB.
+
+![exemplo_conexão](https://user-images.githubusercontent.com/56311925/159396131-03d9a932-01a1-476e-b650-51965ab28db9.jpeg)
+### Inserção
+Exemplo básico de inserção de documentos no banco de dados.
+
+![ex_inserção](https://user-images.githubusercontent.com/56311925/159404577-65201d86-21b8-4b13-b079-ba625770b8d0.png)
+### Consultas
+As consultas suportam funções JavaScript personalizadas. Podemos ver um exemplo de básico de consulta a seguir:
+
+![exemplo_consulta](https://user-images.githubusercontent.com/56311925/159393247-4d62e979-5348-498d-b2a4-8d1b21d56e9f.png)
+### Indexação
+Campos em um documento no MongoDB podem ser indexados com índices primários ou secundários. Podemos ver um exemplo de básico de indexação a seguir:
+
+![exemplo_indexação](https://user-images.githubusercontent.com/56311925/159394753-fbfaf87f-050a-4d68-8838-660b04e660ae.jpeg)
+### Agregação
+Exemplo básico de implementação de uma agregação de dados baseada em um conjunto de critérios.
+
+![exemplo_agregação](https://user-images.githubusercontent.com/56311925/159399900-70d594a2-55f4-40d4-b3f3-31214c8736e3.png)
+
+Para mais exemplos de implementação e fundamentos do MongoDB, acesse [este link](https://docs.mongodb.com/manual/). 
 
 ## Firebase
 <img src="https://seeklogo.com/images/F/firebase-logo-402F407EE0-seeklogo.com.png" width="150"><br>
