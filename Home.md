@@ -1,4 +1,4 @@
-Bem-vindo à wiki do projeto **Fashion SHop**
+Bem-vindo à wiki do projeto **Fashion Shop**
 
 ## Documentos e informações sobre o projeto
 [Especificação de requisitos do software](https://docs.google.com/document/d/1hFa81SbBYfNqaeahpO2y5TmPrfudFcz_D3FONR40Iyk/edit?usp=sharing)  
