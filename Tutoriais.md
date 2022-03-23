@@ -23,7 +23,7 @@ O VScode pode ser baixado [neste link](https://code.visualstudio.com/)
 
 ### Componentes
 Componentes em React são classes ou funções javascript. Eles aceitam entradas arbitrárias (chamadas “props”) e retornam elementos React que descrevem o que deve aparecer na tela. Componentes permitem você dividir a UI em partes independentes, reutilizáveis e pensar em cada parte isoladamente. Por exemplo, um botão, um header, um footer, uma lista, o item da lista, todos esses podem ser componentes a atuarem de forma isolada um do outro.  
-[Tutorial em vídeo com os principais conceitos do React](https://drive.google.com/file/d/1NMdsoSWQsxbm40ApWuIrZxTYvKOunIMh/view)
+[Tutorial em vídeo com os principais conceitos do React](https://drive.google.com/file/d/1-jgGBtt-LlQ3qQqdRbwTZLXy2fyTt-sx/view?usp=sharing)
 
 ### JSX
 JSX é uma extensão de sintaxe para JavaScript. Possui grande parte da sintaxe do HTML, como div, h1, spam, no entanto difere em muitos fatores.Por exemplo, para nomear um elemento como sendo uma classe, no HTML apenas acrescenta-se o atributo _class_, já no JSX a sistaxe é _className_. Os criadores do React recomendam usar JSX com o React para descrever como a UI deve parecer.
