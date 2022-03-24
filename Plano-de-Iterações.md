@@ -22,7 +22,7 @@ Papéis | Nome
 Desenvolvedor e avaliador | [Francisco Guilherme](https://github.com/guisantosfr)
 Desenvolvedor e avaliador | [José Emanuel](https://github.com/jecrs687)
 Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
-Desenvolvedor e avaliador | [Mateus Ribeiro]((https://github.com/mtsrib)
+Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 
 
 ### História planejada do Sprint
