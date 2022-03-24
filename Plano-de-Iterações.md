@@ -6,8 +6,14 @@ Data | Versão | Descrição | Ator
 
 ## 1ª Iteração
 ### Informações do Sprint
+
 Descrição | Valor
 --------- | -----
+Data de Início | 24/03/2022
+Data de Término | 05/04/2022
+Total de Pontos | 
+Duração | 12 dias
+Líder | [Francisco Guilherme](https://github.com/guisantosfr)
 
 ### Papeis
 ### História planejada do sprint
