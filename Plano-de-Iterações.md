@@ -16,6 +16,7 @@ Duração | 12 dias
 Líder | [Francisco Guilherme](https://github.com/guisantosfr)
 
 ### Papeis
+|Papéis|nome|
 ### História planejada do sprint
 ### Avaliação do sprint
 ### Sprint Review
