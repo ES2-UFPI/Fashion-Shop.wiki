@@ -26,8 +26,17 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 
 
 ### História planejada do Sprint
-Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada
------------- | ------ | ------ | ------ | ----------- | ----------
+Caso de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada
+----------- | ------ | ------ | ------ | ----------- | ----------
+Cadastro no sistema | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Cadastro no sistema | Criação de tela de cadastro            | #2 | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Cadastro no sistema | Criação de funcionalidade              | #4 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Login no sistema    | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Login no sistema    | Criação de tela de login               | #3 | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Login no sistema    | Criação de funcionalidade              | #5 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Gerenciar produtos  | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Gerenciar produtos  | Funcionalidade de cadastro de produtos | #6 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Gerenciar produtos  | Funcionalidade de listagem de produtos | #7 | 3 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
