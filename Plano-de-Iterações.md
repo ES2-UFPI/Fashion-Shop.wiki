@@ -23,7 +23,10 @@ Papéis | Nome
 Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada
 ------------ | ------ | ------ | ------ | ----------- | ----------
 
-### Avaliação do sprint
+### Avaliação do Desempenho
+Membro | Desempenho | Avaliação
+------ | ---------- | ---------
+
 ### Sprint Review
 #### Planejado
 #### Implementado
