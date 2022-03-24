@@ -3,6 +3,7 @@
 
 Data | Versão | Descrição | Ator
 ---- | ------ | --------- | ----
+23/03/2022 | 0.1 | Sprint 1: Planejamento | [Francisco Guilherme](https://github.com/guisantosfr)
 
 ## 1ª Iteração
 ### Informações do Sprint
@@ -18,10 +19,10 @@ Líder | [Francisco Guilherme](https://github.com/guisantosfr)
 ### Papeis
 Papéis | Nome
 ------ | ----
-Desenvolvedor e avaliador | {link}
-Desenvolvedor e avaliador | {link}
-Desenvolvedor e avaliador | {link}
-Desenvolvedor e avaliador | {link}
+Desenvolvedor e avaliador | [Francisco Guilherme](https://github.com/guisantosfr)
+Desenvolvedor e avaliador | [José Emanuel](https://github.com/jecrs687)
+Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
+Desenvolvedor e avaliador | [Mateus Ribeiro]((https://github.com/mtsrib)
 
 
 ### História planejada do Sprint
