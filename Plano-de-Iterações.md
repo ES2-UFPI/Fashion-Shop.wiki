@@ -18,6 +18,11 @@ Líder | [Francisco Guilherme](https://github.com/guisantosfr)
 ### Papeis
 Papéis | Nome
 ------ | ----
+Desenvolvedor e avaliador | {link}
+Desenvolvedor e avaliador | {link}
+Desenvolvedor e avaliador | {link}
+Desenvolvedor e avaliador | {link}
+
 
 ### História planejada do Sprint
 Casos de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada
