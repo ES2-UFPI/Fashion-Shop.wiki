@@ -1,4 +1,5 @@
 ## Atalhos
+
 ## Histórico de revisões deste documento
 
 Data | Versão | Descrição | Ator
@@ -28,15 +29,15 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 ### História planejada do Sprint
 Caso de Uso | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
-Cadastro no sistema | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
-Cadastro no sistema | Criação de tela de cadastro            | #2 | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
-Cadastro no sistema | Criação de funcionalidade              | #4 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
-Login no sistema    | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
-Login no sistema    | Criação de tela de login               | #3 | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
-Login no sistema    | Criação de funcionalidade              | #5 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
-Gerenciar produtos  | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
-Gerenciar produtos  | Funcionalidade de cadastro de produtos | #6 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
-Gerenciar produtos  | Funcionalidade de listagem de produtos | #7 | 3 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Cadastro de usuário no sistema - PB3 | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Cadastro de usuário no sistema - PB3 | Criação de tela de cadastro            | #2 | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Cadastro de usuário no sistema - PB3| Criação de funcionalidade              | #4 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Login de usuário no sistema - PB4 | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Login de usuário no sistema - PB4 | Criação de tela de login               | #3 | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Login de usuário no sistema - PB4 | Criação de funcionalidade              | #5 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Gerenciar produtos - PB5 e PB18  | Prototipação de tela                   | #1 | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Não
+Cadastro de produto - PB5 | Funcionalidade de cadastro de produtos | #6 | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
+Listagem de produtos - PB18 | Funcionalidade de listagem de produtos | #7 | 3 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Não
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
