@@ -10,7 +10,7 @@ _Needs the header Authorization: token_
 
 _Needs the header Authorization: token_
 
-And those routes has subroutes
+And those routes have subroutes
 
 ### /auth 
 That route was: 
@@ -31,7 +31,8 @@ and return
 ```json
   {
   "email": "String",
-  "pwd": "String"
+  "pwd": "String",
+"name": "String"
   }
   ```
   and return
