@@ -42,3 +42,20 @@ and return
   "token": "String",
   }
   ``` 
+
+
+## /app
+
+### /products 
+
+>/app/products <kbd> get </kbd> 
+```json
+  {
+  "name": "String",
+  "description": "String",
+  "img": ["String"],
+  "sex": "String" | "man","fem",
+  "sizes": ["String"] | "pp", "p", "m", "g", "gg",
+ "colors": ["String"] | "blue", "green", "gray"
+  }
+  ```
