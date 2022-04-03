@@ -27,7 +27,7 @@ and return
   "token": "String",
   }
   ```
-> /auth/singIn <kbd>post<kbd>
+> /auth/singIn <kbd>post</kbd>
 ```json
   {
   "email": "String",
