@@ -14,7 +14,7 @@ And those routes have subroutes
 
 ### /auth 
 That route was: 
-> /auth/longin 
+> /auth/longin <kbd>post</kbd>
 ```json
   {
   "email": "String",
@@ -27,7 +27,7 @@ and return
   "token": "String",
   }
   ```
-> /auth/singIn
+> /auth/singIn <kbd>post<kbd>
 ```json
   {
   "email": "String",
