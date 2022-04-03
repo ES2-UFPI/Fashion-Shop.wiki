@@ -3,8 +3,10 @@ The backend was created using three main routes:
 > /auth 
 
 > /app
+Needs the header Authorization: token
 
 > /admin
+Needs the header Authorization: token
 
 And those routes has subroutes
 
