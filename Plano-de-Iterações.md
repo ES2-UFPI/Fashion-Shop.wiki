@@ -56,7 +56,7 @@ Membro | Desempenho | Avaliação
 
 #### Implementado
 - Foram prototipadas todas as telas planejadas, exceto a tela de detalhes do produto.
-- ?
+- Foram implementadas todas as páginas planejadas.
 - ?
 
 ### Sprint Retrospective
