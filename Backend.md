@@ -56,6 +56,6 @@ and return
   "img": ["String"],
   "sex": "String" | "man","fem",
   "sizes": ["String"] | "pp", "p", "m", "g", "gg",
- "colors": ["String"] | "blue", "green", "gray"
+  "colors": ["String"] | "blue", "green", "gray"
   }
   ```
