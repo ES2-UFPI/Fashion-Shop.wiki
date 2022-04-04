@@ -32,7 +32,7 @@ and return
   {
   "email": "String",
   "pwd": "String",
-"name": "String"
+  "name": "String"
   }
   ```
   and return
