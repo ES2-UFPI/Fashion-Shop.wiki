@@ -30,13 +30,13 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 ### História planejada do Sprint
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
-Cadastro de usuário - PB3 | Prototipação de tela                   | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
-Cadastro de usuário - PB3 | Criação de tela de cadastro            | [#2](https://github.com/ES2-UFPI/Fashion-Shop/issues/2) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
-Cadastro de usuário - PB3| Criação de funcionalidade              | [#4](https://github.com/ES2-UFPI/Fashion-Shop/issues/4) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
+Cadastro de usuário - PB3 | Prototipação de tela                | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
+Cadastro de usuário - PB3 | Criação de tela                     | [#2](https://github.com/ES2-UFPI/Fashion-Shop/issues/2) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
+Cadastro de usuário - PB3| Criação de funcionalidade            | [#4](https://github.com/ES2-UFPI/Fashion-Shop/issues/4) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
 Login de usuário - PB4 | Prototipação de tela                   | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Login de usuário - PB4 | Criação de tela de login               | [#3](https://github.com/ES2-UFPI/Fashion-Shop/issues/3) | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Login de usuário - PB4 | Criação de funcionalidade              | [#5](https://github.com/ES2-UFPI/Fashion-Shop/issues/5) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
-Gerenciamento de produtos - PB5 e PB18  | Prototipação de tela                   | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
+Gerenciamento de produtos - PB5 e PB18  | Prototipação de tela     | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Cadastro de produto - PB5 | Funcionalidade de cadastro de produtos | [#6](https://github.com/ES2-UFPI/Fashion-Shop/issues/6) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
 Listagem de produtos - PB18 | Funcionalidade de listagem de produtos | [#7](https://github.com/ES2-UFPI/Fashion-Shop/issues/7) | 3 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) |
 
