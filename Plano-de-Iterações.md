@@ -62,4 +62,5 @@ Membro | Desempenho | Avaliação
 ### Sprint Retrospective
 #### Problemas 
 - Os itens do Product Backlog poderiam ser divididos em atividades menores.
+- Cada atividade poderia ter sido quebrada em mais issues.
 #### Ações
