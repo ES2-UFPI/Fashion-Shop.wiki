@@ -32,21 +32,21 @@ PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
 Cadastro de usuário - PB3 | Prototipação de tela | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Cadastro de usuário - PB3 | Criação de tela | [#2](https://github.com/ES2-UFPI/Fashion-Shop/issues/2) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
-Cadastro de usuário - PB3| Criação de funcionalidade | [#4](https://github.com/ES2-UFPI/Fashion-Shop/issues/4) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
+Cadastro de usuário - PB3| Criação de funcionalidade | [#4](https://github.com/ES2-UFPI/Fashion-Shop/issues/4) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | ?
 Login de usuário - PB4 | Prototipação de tela | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Login de usuário - PB4 | Criação de tela de login | [#3](https://github.com/ES2-UFPI/Fashion-Shop/issues/3) | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
-Login de usuário - PB4 | Criação de funcionalidade | [#5](https://github.com/ES2-UFPI/Fashion-Shop/issues/5) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
+Login de usuário - PB4 | Criação de funcionalidade | [#5](https://github.com/ES2-UFPI/Fashion-Shop/issues/5) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | ?
 Gerenciamento de produtos - PB5 e PB18  | Prototipação de tela     | [#1](https://github.com/ES2-UFPI/Fashion-Shop/issues/1) | 5 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
-Cadastro de produto - PB5 | Funcionalidade de cadastro de produtos | [#6](https://github.com/ES2-UFPI/Fashion-Shop/issues/6) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | 
-Listagem de produtos - PB18 | Funcionalidade de listagem de produtos | [#7](https://github.com/ES2-UFPI/Fashion-Shop/issues/7) | 3 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) |
+Cadastro de produto - PB5 | Funcionalidade de cadastro de produtos | [#6](https://github.com/ES2-UFPI/Fashion-Shop/issues/6) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | ?
+Listagem de produtos - PB18 | Funcionalidade de listagem de produtos | [#7](https://github.com/ES2-UFPI/Fashion-Shop/issues/7) | 3 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | ?
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
 ------ | ---------- | ---------
-[Francisco Guilherme](https://github.com/guisantosfr) | |
-[José Emanuel](https://github.com/jecrs687) | |
-[Kevin Keise](https://github.com/KevinKeise) | |
-[Mateus Ribeiro](https://github.com/mtsrib) | |
+[Francisco Guilherme](https://github.com/guisantosfr) | 1.0 | Executou com êxito as atividades propostas
+[José Emanuel](https://github.com/jecrs687) | 1.0 | Executou com êxito as atividades propostas
+[Kevin Keise](https://github.com/KevinKeise) | 1.0 | Executou com êxito as atividades propostas
+[Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou com êxito as atividades propostas
 
 ### Sprint Review
 #### Planejado
@@ -63,4 +63,6 @@ Membro | Desempenho | Avaliação
 #### Problemas 
 - Os itens do Product Backlog poderiam ser divididos em atividades menores.
 - Cada atividade poderia ter sido quebrada em mais issues.
+- Uma issue surgiu no meio do sprint quando não deveria, e acabou não sendo finalizada.
+- As páginas desenvolvidas no frontend ainda não possuem navegação entre elas.
 #### Ações
