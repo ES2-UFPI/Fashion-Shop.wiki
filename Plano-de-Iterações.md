@@ -50,7 +50,14 @@ Membro | Desempenho | Avaliação
 
 ### Sprint Review
 #### Planejado
+- Prototipação das telas: inicial, login e cadastro de usuário e cadastro e detalhes do produto.
+- Implementação das telas: inicial, de login e de cadastro.
+- Implementação no backend das funcionalidades de login e cadastro de usuário e cadastro e listagem de produtos.
+
 #### Implementado
+- Foram prototipadas todas as telas planejadas, exceto a tela de detalhes do produto.
+- ?
+- ?
 
 ### Sprint Retrospective
 #### Problemas 
