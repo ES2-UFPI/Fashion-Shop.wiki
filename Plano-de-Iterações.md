@@ -66,3 +66,4 @@ Membro | Desempenho | Avaliação
 - Uma issue surgiu no meio do sprint quando não deveria, e acabou não sendo finalizada.
 - As páginas desenvolvidas no frontend ainda não possuem navegação entre elas.
 #### Ações
+- Melhor definição das atividades e dos prazos delas.
