@@ -52,12 +52,11 @@ Membro | Desempenho | Avaliação
 #### Planejado
 - Prototipação das telas: inicial, login e cadastro de usuário e cadastro e detalhes do produto.
 - Implementação das telas: inicial, de login e de cadastro.
-- Implementação no backend das funcionalidades de login e cadastro de usuário e cadastro e listagem de produtos.
+- Implementação das funcionalidades de login e cadastro de usuário e cadastro e listagem de produtos.
 
 #### Implementado
-- Foram prototipadas todas as telas planejadas, exceto a tela de detalhes do produto.
-- Foram implementadas todas as páginas planejadas.
-- Foram implementadas os endpoints necessário no backend para a realização das atividades propostas na sprint
+- Foram prototipadas todas as telas planejada.
+- Foram implementadas tadas as páginas planejadas.
 
 ### Sprint Retrospective
 #### Problemas 
