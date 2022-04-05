@@ -61,7 +61,6 @@ Membro | Desempenho | Avaliação
 ### Sprint Retrospective
 #### Problemas 
 - Os itens do Product Backlog poderiam ser divididos em atividades menores.
-- Cada atividade poderia ter sido quebrada em mais issues.
 - Uma issue surgiu no meio do sprint quando não deveria, e acabou não sendo finalizada.
 - As páginas desenvolvidas no frontend ainda não possuem navegação entre elas.
 #### Ações
