@@ -1,5 +1,8 @@
 ## About backend
-The backend was created using three main routes:
+# Insomnia routes
+All the routes are available on insomnia [here](https://github.com/ES2-UFPI/Fashion-Shop/tree/dev/backend/insomnia%20routes)
+
+### The backend was created using three main routes:
 > /auth 
 
 > /app
