@@ -52,7 +52,7 @@ Membro | Desempenho | Avaliação
 #### Planejado
 - Prototipação das telas: inicial, login e cadastro de usuário e cadastro e detalhes do produto.
 - Implementação das telas: inicial, de login e de cadastro.
-- Implementação das funcionalidades de login e cadastro de usuário e cadastro e listagem de produtos.
+- Implementação das funcionalidades de login e cadastro de usuário utilizando chaves criptografadas e cadastro e listagem de produtos.
 
 #### Implementado
 - Foram prototipadas todas as telas planejada.
