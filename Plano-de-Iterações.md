@@ -89,9 +89,9 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
 Protótipo Figma - PB1 | Prototipação de telas pendentes | [#11](https://github.com/ES2-UFPI/Fashion-Shop/issues/11), [#30](https://github.com/ES2-UFPI/Fashion-Shop/issues/30), [#31](https://github.com/ES2-UFPI/Fashion-Shop/issues/31) | 9 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise)
-Carrinho de compras - PB9 | Criar página front-end | | |[Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
-Navegação pelo sistema - PB15 | Implementar navegação no front-end |
-Visualização de produto - PB20 | Criar página no front-end |
+Carrinho de compras - PB9 | Criar página front-end | [#34](https://github.com/ES2-UFPI/Fashion-Shop/issues/34) | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
+Navegação pelo sistema - PB15 | Implementar navegação no front-end | [#32](https://github.com/ES2-UFPI/Fashion-Shop/issues/32), [#33](https://github.com/ES2-UFPI/Fashion-Shop/issues/33) | 
+Visualização de produto - PB20 | Criar página no front-end | [#35](https://github.com/ES2-UFPI/Fashion-Shop/issues/35) | 
 
 
 ### Avaliação do Desempenho
