@@ -89,9 +89,9 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
 Protótipo Figma - PB1 | Prototipação de telas pendentes | ? | 9 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise)
-Carrinho de compras - PB9 | Criar front-end | | |[Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
-Navegação pelo sistema - PB15 | Implementar no front-end |
-Visualização de produto - PB20 | Implementar no front-end |
+Carrinho de compras - PB9 | Criar página front-end | | |[Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
+Navegação pelo sistema - PB15 | Implementar navegação no front-end |
+Visualização de produto - PB20 | Criar página no front-end |
 
 
 ### Avaliação do Desempenho
