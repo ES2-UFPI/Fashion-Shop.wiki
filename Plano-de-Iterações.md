@@ -26,7 +26,6 @@ Desenvolvedor e avaliador | [José Emanuel](https://github.com/jecrs687)
 Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
 Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 
-
 ### História planejada do Sprint
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
@@ -63,5 +62,43 @@ Membro | Desempenho | Avaliação
 - Os itens do Product Backlog poderiam ser divididos em atividades menores.
 - Uma issue surgiu no meio do sprint quando não deveria, e acabou não sendo finalizada.
 - As páginas desenvolvidas no frontend ainda não possuem navegação entre elas.
+
 #### Ações
 - Melhor definição das atividades e dos prazos delas.
+
+## 2ª Iteração
+### Informações do Sprint
+
+Descrição | Valor
+--------- | -----
+Data de Início | 15/04/2022
+Data de Término | ??/04/2022
+Total de Pontos | ?
+Duração | ? dias
+Líder | [?](https://github.com/?)
+
+### Papeis
+Papéis | Nome
+------ | ----
+Desenvolvedor e avaliador | [Francisco Guilherme](https://github.com/guisantosfr)
+Desenvolvedor e avaliador | [José Emanuel](https://github.com/jecrs687)
+Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
+Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
+
+### História planejada do Sprint
+PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
+----------- | ------ | ------ | ------ | ----------- | ----------
+
+### Avaliação do Desempenho
+Membro | Desempenho | Avaliação
+------ | ---------- | ---------
+
+### Sprint Review
+#### Planejado
+
+#### Implementado
+
+### Sprint Retrospective
+#### Problemas 
+
+#### Ações
