@@ -88,6 +88,8 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 ### História planejada do Sprint
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
+Protótipo Figma - PB1 
+Carrinho de compras - PB9
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
