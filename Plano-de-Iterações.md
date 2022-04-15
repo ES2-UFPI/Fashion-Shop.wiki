@@ -92,7 +92,7 @@ Protótipo Figma - PB1 | Prototipação de telas pendentes | [#11](https://githu
 Carrinho de compras - PB9 | Criar página front-end | [#34](https://github.com/ES2-UFPI/Fashion-Shop/issues/34) | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
 Navegação pelo sistema - PB15 | Implementar navegação no front-end | [#32](https://github.com/ES2-UFPI/Fashion-Shop/issues/32), [#33](https://github.com/ES2-UFPI/Fashion-Shop/issues/33) | 10 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
 Visualização de produto - PB20 | Criar página no front-end | [#35](https://github.com/ES2-UFPI/Fashion-Shop/issues/35) | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | 
-Responsividade - PB14 | Adaptar telas da aplicação| ? | 10 | [Guilherme](https://github.com/guisantosfr)
+Responsividade - PB14 | Adaptar telas da aplicação| [#35](https://github.com/ES2-UFPI/Fashion-Shop/issues/35), [#36](https://github.com/ES2-UFPI/Fashion-Shop/issues/36) | 10 | [Guilherme](https://github.com/guisantosfr)
 
 
 ### Avaliação do Desempenho
