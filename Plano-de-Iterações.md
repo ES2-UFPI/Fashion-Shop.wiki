@@ -88,7 +88,7 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 ### História planejada do Sprint
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
-Protótipo Figma - PB1 
+Protótipo Figma - PB1 | Prototipação de telas pendentes | ? | 9 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise)
 Carrinho de compras - PB9
 Navegação pelo sistema - PB15
 Visualização de produto - PB20
