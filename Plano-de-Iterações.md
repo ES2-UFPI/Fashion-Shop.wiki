@@ -90,6 +90,9 @@ PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
 Protótipo Figma - PB1 
 Carrinho de compras - PB9
+Navegação pelo sistema - PB15
+Visualização de produto - PB20
+
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
