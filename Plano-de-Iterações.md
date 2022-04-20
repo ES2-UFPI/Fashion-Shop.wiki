@@ -71,10 +71,10 @@ Membro | Desempenho | Avaliação
 
 Descrição | Valor
 --------- | -----
-Data de Início | 15/04/2022
-Data de Término | 03/05/2022
-Total de Pontos | ?
-Duração | ? dias
+Data de Início | 19/04/2022
+Data de Término | 28/04/2022
+Total de Pontos | 50
+Duração | 9 dias
 Líder | [Kevin Keise](https://github.com/KevinKeise)
 
 ### Papeis
