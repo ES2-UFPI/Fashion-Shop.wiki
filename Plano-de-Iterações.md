@@ -96,7 +96,7 @@ Responsividade - PB14 | Adaptar telas da aplicação| [#35](https://github.com/E
 Visualizaçao de produto - PB20 | Criar rota back-end para obter informações adicionais do produto | [#40](https://github.com/ES2-UFPI/Fashion-Shop/issues/40) | 5 | [emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib)
 Carrinho de compras - PB9 | Criar rota back-end para cadastrar a compra no banco de dados | [#38](https://github.com/ES2-UFPI/Fashion-Shop/issues/38) | 5 | [emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib)
 Carrinho de compras - PB9 | Criar rota back-end para obter a compra no banco de dados | [#39](https://github.com/ES2-UFPI/Fashion-Shop/issues/39) | 5 | [emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib)
-Busca por Produtos - PB2 | Implementar front-end | | 7 | [Kevin](https://github.com/KevinKeise)  |
+Busca por Produtos - PB2 | Implementar front-end | [#59](https://github.com/ES2-UFPI/Fashion-Shop/issues/59) | 7 | [Kevin](https://github.com/KevinKeise)  |
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
