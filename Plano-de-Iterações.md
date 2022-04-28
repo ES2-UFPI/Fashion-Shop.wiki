@@ -96,7 +96,6 @@ Visualizaçao de produto - PB20 | Criar rota back-end para obter informações a
 Responsividade - PB14 | Adaptar telas da aplicação| [#35](https://github.com/ES2-UFPI/Fashion-Shop/issues/35), [#36](https://github.com/ES2-UFPI/Fashion-Shop/issues/36), [#37](https://github.com/ES2-UFPI/Fashion-Shop/issues/37), [#48](https://github.com/ES2-UFPI/Fashion-Shop/issues/48), [#49](https://github.com/ES2-UFPI/Fashion-Shop/issues/49) | 16 | [Guilherme](https://github.com/guisantosfr)
 Carrinho de compras - PB9 | Criar rotas back-end | [#38](https://github.com/ES2-UFPI/Fashion-Shop/issues/38), [#39](https://github.com/ES2-UFPI/Fashion-Shop/issues/39) | 10 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib)
 Busca por Produtos - PB2 | Implementar front-end | [#59](https://github.com/ES2-UFPI/Fashion-Shop/issues/59), [#69](https://github.com/ES2-UFPI/Fashion-Shop/issues/69) | 13 | [Kevin](https://github.com/KevinKeise)  | Sim
---- | Tarefas de integração contínua | [#56](https://github.com/ES2-UFPI/Fashion-Shop/issues/56), [#58](https://github.com/ES2-UFPI/Fashion-Shop/issues/58), [#65](https://github.com/ES2-UFPI/Fashion-Shop/issues/65) | 15 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise), [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib)
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
