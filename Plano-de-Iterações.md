@@ -100,13 +100,19 @@ Busca por Produtos - PB2 | Implementar front-end | [#59](https://github.com/ES2-
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
 ------ | ---------- | ---------
+[Francisco Guilherme](https://github.com/guisantosfr) | 1.0 | Executou com êxito as atividades propostas
+[José Emanuel](https://github.com/jecrs687) | 1.0 | Executou com parcialmente as atividades propostas
+[Kevin Keise](https://github.com/KevinKeise) | 1.0 | Executou com êxito as atividades propostas
+[Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou com parcialmente as atividades propostas
 
 ### Sprint Review
 #### Planejado
 
 #### Implementado
-
+- Foram prototipadas todas as telas planejada.
+- Foram implementadas tadas as páginas planejadas.
 ### Sprint Retrospective
 #### Problemas 
 
 #### Ações
+- Melhorar a codificação para evitar revisões de código contantes.
