@@ -6,6 +6,8 @@ Data | Versão | Descrição | Ator
 ---- | ------ | --------- | ----
 23/03/2022 | 0.1 | Sprint 1: Planejamento | [Francisco Guilherme](https://github.com/guisantosfr)
 04/04/2022 | 0.2 | Sprint 1: Avaliação de desempenho | [Francisco Guilherme](https://github.com/guisantosfr)
+19/04/2022 | 0.3 | Sprint 1: Planejamento | [Kevin Keise](https://github.com/KevinKeise)
+02/05/2022 | 0.4 | Sprint 2: Avaliação de desempenho | [Kevin Keise](https://github.com/KevinKeise)
 
 ## 1ª Iteração
 ### Informações do Sprint
