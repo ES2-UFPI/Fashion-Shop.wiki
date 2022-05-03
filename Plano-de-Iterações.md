@@ -75,7 +75,7 @@ Descrição | Valor
 --------- | -----
 Data de Início | 19/04/2022
 Data de Término | 03/05/2022
-Total de Pontos | ??
+Total de Pontos | 84
 Duração | 14 dias
 Líder | [Kevin Keise](https://github.com/KevinKeise)
 
