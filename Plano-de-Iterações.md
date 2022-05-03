@@ -94,7 +94,7 @@ Protótipo Figma - PB1 | Prototipação de telas pendentes | [#11](https://githu
 Carrinho de compras - PB9 | Criar página front-end | [#34](https://github.com/ES2-UFPI/Fashion-Shop/issues/34) | 3 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Navegação pelo sistema - PB15 | Implementar navegação no front-end | [#32](https://github.com/ES2-UFPI/Fashion-Shop/issues/32), [#33](https://github.com/ES2-UFPI/Fashion-Shop/issues/33), [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67), [#70](https://github.com/ES2-UFPI/Fashion-Shop/issues/70), [#71](https://github.com/ES2-UFPI/Fashion-Shop/issues/71) | 19 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
 Visualização de produto - PB20 | Criar página no front-end | [#35](https://github.com/ES2-UFPI/Fashion-Shop/issues/35), [#63](https://github.com/ES2-UFPI/Fashion-Shop/issues/63), [#64](https://github.com/ES2-UFPI/Fashion-Shop/issues/64) | 9 | [Guilherme](https://github.com/guisantosfr), [Kevin](https://github.com/KevinKeise) | Sim
-Visualizaçao de produto - PB20 | Criar rota back-end para obter informações adicionais do produto | [#40](https://github.com/ES2-UFPI/Fashion-Shop/issues/40) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Parcial
+Visualizaçao de produto - PB20 | Criar rotas no back-end para obter informações adicionais do produto | [#40](https://github.com/ES2-UFPI/Fashion-Shop/issues/40) | 5 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Sim
 Responsividade - PB14 | Adaptar telas da aplicação| [#35](https://github.com/ES2-UFPI/Fashion-Shop/issues/35), [#36](https://github.com/ES2-UFPI/Fashion-Shop/issues/36), [#37](https://github.com/ES2-UFPI/Fashion-Shop/issues/37), [#48](https://github.com/ES2-UFPI/Fashion-Shop/issues/48), [#49](https://github.com/ES2-UFPI/Fashion-Shop/issues/49) | 16 | [Guilherme](https://github.com/guisantosfr) | Sim
 Carrinho de compras - PB9 | Criar rotas back-end | [#38](https://github.com/ES2-UFPI/Fashion-Shop/issues/38), [#39](https://github.com/ES2-UFPI/Fashion-Shop/issues/39) | 10 | [Emanuel](https://github.com/jecrs687), [Mateus](https://github.com/mtsrib) | Parcial
 Busca por Produtos - PB2 | Implementar front-end | [#59](https://github.com/ES2-UFPI/Fashion-Shop/issues/59), [#69](https://github.com/ES2-UFPI/Fashion-Shop/issues/69) | 13 | [Kevin](https://github.com/KevinKeise)  | Sim
@@ -103,23 +103,32 @@ Busca por Produtos - PB2 | Implementar front-end | [#59](https://github.com/ES2-
 Membro | Desempenho | Avaliação
 ------ | ---------- | ---------
 [Francisco Guilherme](https://github.com/guisantosfr) | 1.0 | Executou com êxito as atividades propostas
-[José Emanuel](https://github.com/jecrs687) | 1.0 | Executou com parcialmente as atividades propostas
+[José Emanuel](https://github.com/jecrs687) | 1.0 | Executou parcialmente as atividades propostas
 [Kevin Keise](https://github.com/KevinKeise) | 1.0 | Executou com êxito as atividades propostas
-[Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou com parcialmente as atividades propostas
+[Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou parcialmente as atividades propostas
 
 ### Sprint Review
 #### Planejado
 - Responsividade das telas
 - Navegação no site
 - Funcionalidades de busca, filtragem, detalhes de produto e carrinho
+- Rotas no backend para informações adicionais sobre produto, carrinho e pedido
+- CI/CD, testes 
 
 #### Implementado
 - Foram implementadas todas as tarefas de frontend planejadas.
+- As rotas foram implementadas, exceto a de pedido.
+- Backend: configurado CI/CD no Heroku 
+- Backend: alguns testes de unidade com Jest 
 
 ### Sprint Retrospective
 #### Problemas 
 - Problemas de codificação (muitas revisões de códigos)
 - CI / CD e testes não foram implementados
+- Não foi configurado CI / CD no GitHub Actions
+- Dificuldade em resolver/fechar algumas issues no tempo da sprint
 
 #### Ações
 - Melhorar a codificação para evitar revisões de código constantes.
+- Fazer um planejamento da sprint melhor.
+- Acelerar o desenvolvimento no backend.
