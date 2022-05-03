@@ -124,7 +124,6 @@ Membro | Desempenho | Avaliação
 ### Sprint Retrospective
 #### Problemas 
 - Problemas de codificação (muitas revisões de códigos)
-- CI / CD e testes não foram implementados
 - Não foi configurado CI / CD no GitHub Actions
 - Dificuldade em resolver/fechar algumas issues no tempo da sprint
 
