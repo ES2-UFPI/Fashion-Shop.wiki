@@ -107,12 +107,16 @@ Membro | Desempenho | Avaliação
 
 ### Sprint Review
 #### Planejado
+- Responsividade das telas
+- Navegação no site
+- Funcionalidades de busca, filtragem, detalhes de produto e carrinho
 
 #### Implementado
-- Foram prototipadas todas as telas planejada.
-- Foram implementadas tadas as páginas planejadas.
+- Foram implementadas todas as tarefas de frontend planejadas.
+
 ### Sprint Retrospective
 #### Problemas 
+- CI / CD não foi implementado
 
 #### Ações
-- Melhorar a codificação para evitar revisões de código contantes.
+- Melhorar a codificação para evitar revisões de código constantes.
