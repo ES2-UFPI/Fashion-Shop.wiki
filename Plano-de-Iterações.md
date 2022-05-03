@@ -118,7 +118,8 @@ Membro | Desempenho | Avaliação
 
 ### Sprint Retrospective
 #### Problemas 
-- CI / CD não foi implementado
+- Problemas de codificação (muitas revisões de códigos)
+- CI / CD e testes não foram implementados
 
 #### Ações
 - Melhorar a codificação para evitar revisões de código constantes.
