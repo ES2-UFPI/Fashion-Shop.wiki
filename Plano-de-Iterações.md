@@ -6,8 +6,10 @@ Data | Versão | Descrição | Ator
 ---- | ------ | --------- | ----
 23/03/2022 | 0.1 | Sprint 1: Planejamento | [Francisco Guilherme](https://github.com/guisantosfr)
 04/04/2022 | 0.2 | Sprint 1: Avaliação de desempenho | [Francisco Guilherme](https://github.com/guisantosfr)
-19/04/2022 | 0.3 | Sprint 1: Planejamento | [Kevin Keise](https://github.com/KevinKeise)
+19/04/2022 | 0.3 | Sprint 2: Planejamento | [Kevin Keise](https://github.com/KevinKeise)
 02/05/2022 | 0.4 | Sprint 2: Avaliação de desempenho | [Kevin Keise](https://github.com/KevinKeise)
+04/05/2022 | 0.5 | Sprint 3: Planejamento | ?
+12/05/2022 | 0.6 | Sprint 3: Avaliação de desempenho | ?
 
 ## 1ª Iteração
 ### Informações do Sprint
@@ -24,7 +26,7 @@ Líder | [Francisco Guilherme](https://github.com/guisantosfr)
 Papéis | Nome
 ------ | ----
 Desenvolvedor e avaliador | [Francisco Guilherme](https://github.com/guisantosfr)
-Desenvolvedor e avaliador | [José Emanuel](https://github.com/jecrs687)
+Desenvolvedor e avaliador | [Emanuel Cascone](https://github.com/jecrs687)
 Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
 Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 
@@ -45,7 +47,7 @@ Listagem de produtos - PB18 | Funcionalidade de listagem de produtos | [#7](http
 Membro | Desempenho | Avaliação
 ------ | ---------- | ---------
 [Francisco Guilherme](https://github.com/guisantosfr) | 1.0 | Executou com êxito as atividades propostas
-[José Emanuel](https://github.com/jecrs687) | 1.0 | Executou com êxito as atividades propostas
+[Emanuel Cascone](https://github.com/jecrs687) | 1.0 | Executou com êxito as atividades propostas
 [Kevin Keise](https://github.com/KevinKeise) | 1.0 | Executou com êxito as atividades propostas
 [Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou com êxito as atividades propostas
 
@@ -83,7 +85,7 @@ Líder | [Kevin Keise](https://github.com/KevinKeise)
 Papéis | Nome
 ------ | ----
 Desenvolvedor e avaliador | [Francisco Guilherme](https://github.com/guisantosfr)
-Desenvolvedor e avaliador | [José Emanuel](https://github.com/jecrs687)
+Desenvolvedor e avaliador | [Emanuel Cascone](https://github.com/jecrs687)
 Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
 Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 
@@ -103,7 +105,7 @@ Busca por Produtos - PB2 | Implementar front-end | [#59](https://github.com/ES2-
 Membro | Desempenho | Avaliação
 ------ | ---------- | ---------
 [Francisco Guilherme](https://github.com/guisantosfr) | 1.1 | Executou com êxito as atividades propostas
-[José Emanuel](https://github.com/jecrs687) | 0.9 | Executou parcialmente as atividades propostas
+[Emanuel Cascone](https://github.com/jecrs687) | 0.9 | Executou parcialmente as atividades propostas
 [Kevin Keise](https://github.com/KevinKeise) | 1.1 | Executou com êxito as atividades propostas
 [Mateus Ribeiro](https://github.com/mtsrib) | 0.9 | Executou parcialmente as atividades propostas
 
@@ -131,3 +133,36 @@ Membro | Desempenho | Avaliação
 - Melhorar a codificação para evitar revisões de código constantes.
 - Fazer um planejamento da sprint melhor.
 - Acelerar o desenvolvimento no backend.
+
+## 3ª Iteração
+### Informações do Sprint
+
+Descrição | Valor
+--------- | -----
+Data de Início | 05/05/2022
+Data de Término | 12/05/2022
+Total de Pontos | ??
+Duração | 7 dias
+Líder | [Emanuel Cascone](https://github.com/jecrs687)
+
+### Papeis
+Papéis | Nome
+------ | ----
+Desenvolvedor e avaliador | [Francisco Guilherme](https://github.com/guisantosfr)
+Desenvolvedor e avaliador | [Emanuel Cascone](https://github.com/jecrs687)
+Desenvolvedor e avaliador | [Kevin Keise](https://github.com/KevinKeise)
+Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
+
+### História planejada do Sprint
+PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
+----------- | ------ | ------ | ------ | ----------- | ----------
+
+### Avaliação do Desempenho
+Membro | Desempenho | Avaliação
+------ | ---------- | ---------
+
+### Sprint Review
+#### Planejado
+#### Implementado
+#### Problemas
+#### Ações
