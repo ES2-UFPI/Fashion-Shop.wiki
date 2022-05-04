@@ -8,8 +8,8 @@ Data | Versão | Descrição | Ator
 04/04/2022 | 0.2 | Sprint 1: Avaliação de desempenho | [Francisco Guilherme](https://github.com/guisantosfr)
 19/04/2022 | 0.3 | Sprint 2: Planejamento | [Kevin Keise](https://github.com/KevinKeise)
 02/05/2022 | 0.4 | Sprint 2: Avaliação de desempenho | [Kevin Keise](https://github.com/KevinKeise)
-04/05/2022 | 0.5 | Sprint 3: Planejamento | ?
-12/05/2022 | 0.6 | Sprint 3: Avaliação de desempenho | ?
+04/05/2022 | 0.5 | Sprint 3: Planejamento | [Emanuel Cascone](https://github.com/jecrs687)
+12/05/2022 | 0.6 | Sprint 3: Avaliação de desempenho | [Emanuel Cascone](https://github.com/jecrs687)
 
 ## 1ª Iteração
 ### Informações do Sprint
