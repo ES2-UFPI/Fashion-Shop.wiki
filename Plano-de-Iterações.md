@@ -157,7 +157,7 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
 Visualização de produto - PB20 | Concluir tela de visualização de produto | [#101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
-Navegação pelo sistema - PB15 | Implementar link de logout | #101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
+Navegação pelo sistema - PB15 | Implementar link de logout | [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
 
 
 ### Avaliação do Desempenho
