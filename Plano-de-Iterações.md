@@ -158,7 +158,6 @@ PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
 Visualização de produto - PB20 | Concluir tela de visualização de produto | [#101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
 Navegação pelo sistema - PB15 | Implementar link de logout | [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
-
 Chat de mensagens - P12 | Concluir tela de visualização de produto | [#102](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
 Compra - PB15 | Implementar rota de cadastrar compra | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | ?
 
