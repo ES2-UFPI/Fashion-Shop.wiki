@@ -141,7 +141,7 @@ Descrição | Valor
 --------- | -----
 Data de Início | 05/05/2022
 Data de Término | 12/05/2022
-Total de Pontos | ??
+Total de Pontos | 35
 Duração | 7 dias
 Líder | [Emanuel Cascone](https://github.com/jecrs687)
 
@@ -159,7 +159,7 @@ PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 Visualização de produto - PB20 | Concluir tela de visualização de produto | [#101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | Sim
 Navegação pelo sistema - PB15 | Implementar link de logout | [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | Não
 Chat com a loja - PB13 | Implementar componente de chat | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103), [#104](https://github.com/ES2-UFPI/Fashion-Shop/issues/104) | 13 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | ?
-Processamento de compra - PB8 | Implementar rota de cadastrar compra | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103) | 3 | [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | ?
+Processamento de compra - PB8 | Implementar rota de cadastrar compra | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103) | 3 | [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Sim
 Integração da aplicação - PB21 | Integrar frontend e backend | [#105](https://github.com/ES2-UFPI/Fashion-Shop/issues/105) | 13 |  [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Sim
 
 
@@ -174,11 +174,13 @@ Membro | Desempenho | Avaliação
 ### Sprint Review
 #### Planejado
 - Conexão entre frontend e backend
-- Integração contínua pendente
+- Integração contínua e testes
 - Funcionalidade de chat
+- Rota no backend para pedidos que tinha ficado pendente
 
 #### Implementado
 - Conexão entre frontend e backend
+- Integração contínua parcialmente
 
 #### Problemas
 - Os poucos dias da sprint somados a problemas anteriores impediram a equipe de ser mais produtiva.
