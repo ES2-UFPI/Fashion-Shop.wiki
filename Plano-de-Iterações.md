@@ -159,7 +159,7 @@ PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 Visualização de produto - PB20 | Concluir tela de visualização de produto | [#101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | Sim
 Navegação pelo sistema - PB15 | Implementar link de logout | [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | Não
 Chat com a loja - PB13 | Implementar componente de chat | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103), [#104](https://github.com/ES2-UFPI/Fashion-Shop/issues/104) | 13 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Não
-Processamento de compra - PB8 | Implementar rota de cadastrar compra | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103) | 3 | [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Sim
+Processamento de compra - PB8 | Implementar rota de cadastrar compra | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103) | 3 | [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Não
 Integração da aplicação - PB21 | Integrar frontend e backend | [#105](https://github.com/ES2-UFPI/Fashion-Shop/issues/105) | 13 |  [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Sim
 
 
