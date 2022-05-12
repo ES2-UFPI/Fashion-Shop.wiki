@@ -171,6 +171,8 @@ Membro | Desempenho | Avaliação
 [Kevin Keise](https://github.com/KevinKeise) | 1.0 | Executou parcialmente as atividades propostas
 [Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou parcialmente as atividades propostas
 
+## Testes realizados na issue #58 e executado na PR #98
+
 ### Sprint Review
 #### Planejado
 - Conexão entre frontend e backend
