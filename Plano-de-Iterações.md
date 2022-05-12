@@ -174,13 +174,12 @@ Membro | Desempenho | Avaliação
 ### Sprint Review
 #### Planejado
 - Conexão entre frontend e backend
-- Integração contínua e testes
+- Integração contínua pendente
 - Funcionalidade de chat
 - Rota no backend para pedidos que tinha ficado pendente
 
 #### Implementado
 - Conexão entre frontend e backend
-- Integração contínua parcialmente
 
 #### Problemas
 - Os poucos dias da sprint somados a problemas anteriores impediram a equipe de ser mais produtiva.
