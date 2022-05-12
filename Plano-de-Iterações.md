@@ -156,20 +156,29 @@ Desenvolvedor e avaliador | [Mateus Ribeiro](https://github.com/mtsrib)
 ### História planejada do Sprint
 PB Item | Tarefa | Issues | Pontos | Responsável | Finalizada
 ----------- | ------ | ------ | ------ | ----------- | ----------
-Visualização de produto - PB20 | Concluir tela de visualização de produto | [#101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
-Navegação pelo sistema - PB15 | Implementar link de logout | [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | ?
+Visualização de produto - PB20 | Concluir tela de visualização de produto | [#101](https://github.com/ES2-UFPI/Fashion-Shop/issues/101) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | Sim
+Navegação pelo sistema - PB15 | Implementar link de logout | [#67](https://github.com/ES2-UFPI/Fashion-Shop/issues/67) | 3 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise) | Não
 Chat com a loja - PB13 | Implementar componente de chat | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103), [#104](https://github.com/ES2-UFPI/Fashion-Shop/issues/104) | 13 | [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | ?
 Processamento de compra - PB8 | Implementar rota de cadastrar compra | [#103](https://github.com/ES2-UFPI/Fashion-Shop/issues/103) | 3 | [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | ?
-Integração da aplicação - PB21 | Integrar frontend e backend | [#105](https://github.com/ES2-UFPI/Fashion-Shop/issues/105) | 13 |  [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | ?
+Integração da aplicação - PB21 | Integrar frontend e backend | [#105](https://github.com/ES2-UFPI/Fashion-Shop/issues/105) | 13 |  [Francisco Guilherme](https://github.com/guisantosfr), [Kevin Keise](https://github.com/KevinKeise), [Emanuel Cascone](https://github.com/jecrs687), [Mateus Ribeiro](https://github.com/mtsrib) | Sim
 
 
 ### Avaliação do Desempenho
 Membro | Desempenho | Avaliação
 ------ | ---------- | ---------
-
+[Francisco Guilherme](https://github.com/guisantosfr) | 1.0 | Executou parcialmente as atividades propostas
+[Emanuel Cascone](https://github.com/jecrs687) | 1.0 | Executou parcialmente as atividades propostas
+[Kevin Keise](https://github.com/KevinKeise) | 1.0 | Executou parcialmente as atividades propostas
+[Mateus Ribeiro](https://github.com/mtsrib) | 1.0 | Executou parcialmente as atividades propostas
 
 ### Sprint Review
 #### Planejado
+- Conexão entre frontend e backend
+- Integração contínua pendente
+- Funcionalidade de chat
+
 #### Implementado
+- Conexão entre frontend e backend
+
 #### Problemas
-#### Ações
+- Os poucos dias da sprint somados a problemas anteriores impediram a equipe de ser mais produtiva.
