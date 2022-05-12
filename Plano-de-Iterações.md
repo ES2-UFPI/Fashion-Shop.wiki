@@ -186,5 +186,6 @@ Membro | Desempenho | Avaliação
 ### Sprint Retrospective
 #### Problemas
 - Os poucos dias da sprint somados a problemas anteriores impediram a equipe de ser mais produtiva.
+- Os integrantes da equipe tiveram problemas com tecnologias.
 
 #### Ações
